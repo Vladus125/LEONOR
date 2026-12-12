@@ -1,5 +1,7 @@
 @import "./components/sidebar.css";
 @import "./components/header.css";
+@import "./components/stat-card.css";
+
 @import "./pages/dashboard.css";
 
 /* Global Styles */
