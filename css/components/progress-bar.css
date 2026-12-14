@@ -1,0 +1,26 @@
+.progress-bar {
+  --progress-bar-accent: var(--color-accent);
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 8px;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--border-color);
+  overflow: hidden;
+}
+
+.progress-bar::-webkit-progress-bar {
+  background-color: var(--border-color);
+  border-radius: 999px;
+}
+
+.progress-bar::-webkit-progress-value {
+  background-color: var(--progress-bar-accent);
+  border-radius: 999px;
+}
+
+.progress-bar::-moz-progress-bar {
+  background-color: var(--progress-bar-accent);
+  border-radius: 999px;
+}

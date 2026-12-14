@@ -98,7 +98,7 @@
   outline-offset: 3px;
 }
 
-/*Sidebar Media request*/
+/*Sidebar Media Query*/
 @media (prefers-reduced-motion: reduce) {
   .sidebar__link {
     transition: none;

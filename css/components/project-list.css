@@ -1,0 +1,117 @@
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  list-style: none;
+}
+
+.project-list .progress-bar {
+  --progress-bar-accent: var(--project-accent);
+}
+
+.project-list__item {
+  --project-accent: var(--color-cyan);
+  min-width: 0;
+}
+
+.project-list__item:not(:last-child) {
+  border-bottom: var(--border-width) solid var(--border-color);
+  padding-bottom: var(--spacing-xs);
+}
+
+.project-list__link {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--spacing-sm-md);
+  padding: var(--spacing-sm) var(--spacing-xs);
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-normal);
+}
+
+.project-list__icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: color-mix(in srgb, var(--project-accent) 12%, transparent);
+  border-radius: var(--radius-md);
+}
+.project-list__icon {
+  width: var(--icon-size-md);
+  height: var(--icon-size-md);
+  stroke-width: var(--icon-stroke-width);
+  color: var(--project-accent);
+}
+
+.project-list__name {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.project-list__progress {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.project-list__percentage {
+  flex-shrink: 0;
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--color-text);
+}
+
+.project-list__arrow {
+  width: var(--icon-size-sm);
+  height: var(--icon-size-sm);
+  color: var(--color-muted);
+  stroke-width: var(--icon-stroke-width);
+  transition:
+    color var(--transition-normal),
+    transform var(--transition-normal);
+}
+
+.project-list__item--cyan {
+  --project-accent: var(--color-cyan);
+}
+
+.project-list__item--purple {
+  --project-accent: var(--color-accent);
+}
+
+.project-list__item--blue {
+  --project-accent: var(--color-blue);
+}
+
+/* Project List Interactive States */
+.project-list__link:hover {
+  background-color: var(--color-hover);
+}
+.project-list__link:hover .project-list__arrow {
+  color: var(--color-text);
+  transform: translateX(3px);
+}
+
+.project-list__link:active {
+  background-color: var(--color-active);
+}
+.project-list__link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* Project List Media Queries */
+@media (prefers-reduced-motion: reduce) {
+  .project-list__link,
+  .project-list__arrow {
+    transition: none;
+  }
+
+  .project-list__link:hover .project-list__arrow {
+    transform: none;
+  }
+}

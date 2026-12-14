@@ -119,12 +119,18 @@
 
 .projects-section {
   grid-area: projects-section;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
 }
 
 .activity-section {
   grid-area: activity-section;
+  padding: var(--spacing-md);
 }
 
 .quick-access-section {
   grid-area: quick-access-section;
+  padding: var(--spacing-md);
 }
