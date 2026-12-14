@@ -127,6 +127,9 @@
 
 .activity-section {
   grid-area: activity-section;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
   padding: var(--spacing-md);
 }
 

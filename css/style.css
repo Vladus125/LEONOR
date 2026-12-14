@@ -4,6 +4,7 @@
 @import "./components/section-header.css";
 @import "./components/project-list.css";
 @import "./components/progress-bar.css";
+@import "./components/activity-list.css";
 
 @import "./pages/dashboard.css";
 
