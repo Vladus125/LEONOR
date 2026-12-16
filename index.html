@@ -20,12 +20,7 @@
           <div class="sidebar__header">
             <img class="sidebar__logo" src="./assets/icons/logo.svg" alt="" />
             <div class="sidebar__brand">
-              <a
-                class="sidebar__title"
-                href="./index.html"
-                title="Learn, Execute, Organize, Navigate, Observe, Reflect"
-                >L.E.O.N.O.R.</a
-              >
+              <span class="sidebar__title">L.E.O.N.O.R.</span>
               <span class="sidebar__subtitle"
                 >Personal Intelligence System</span
               >
@@ -564,7 +559,7 @@
               </li>
             </ul>
           </section>
-          <section class="main-section quick-access-section">
+          <section class="main-section goals-section">
             <header class="section-header">
               <div class="section-header__heading">
                 <i
@@ -583,6 +578,121 @@
                 ></i>
               </a>
             </header>
+            <div class="goals-section__body">
+              <div class="goals-section__overall">
+                <svg
+                  class="circular-progress"
+                  viewBox="0 0 100 100"
+                  role="img"
+                  aria-label="Overall progress: 60%"
+                >
+                  <circle
+                    class="circular-progress__track"
+                    cx="50"
+                    cy="50"
+                    r="42"
+                    fill="none"
+                  />
+
+                  <circle
+                    class="circular-progress__value"
+                    cx="50"
+                    cy="50"
+                    r="42"
+                    fill="none"
+                    pathLength="100"
+                    stroke-dasharray="60 40"
+                    transform="rotate(-90 50 50)"
+                  />
+
+                  <text
+                    class="circular-progress__percentage"
+                    x="50"
+                    y="49"
+                    text-anchor="middle"
+                  >
+                    60%
+                  </text>
+
+                  <text
+                    class="circular-progress__label"
+                    x="50"
+                    y="64"
+                    text-anchor="middle"
+                  >
+                    Overall
+                  </text>
+                </svg>
+              </div>
+              <div class="goals-section__weekly">
+                <h3 class="goals-section__weekly-title">This Week's Goals</h3>
+                <p class="goals-section__weekly-description">
+                  3 of 5 completed
+                </p>
+                <progress
+                  class="progress-bar"
+                  value="60"
+                  max="100"
+                  aria-label="Goals progress"
+                ></progress>
+              </div>
+              <div class="goals-section__checklist">
+                <ul class="goal-list">
+                  <li class="goal-list__item">
+                    <label class="goal-list__label"
+                      ><input
+                        class="goal-list__checkbox"
+                        type="checkbox"
+                        checked
+                      />
+                      <span class="goal-list__text"
+                        >Set up project structure</span
+                      >
+                    </label>
+                  </li>
+                  <li class="goal-list__item">
+                    <label class="goal-list__label"
+                      ><input
+                        class="goal-list__checkbox"
+                        type="checkbox"
+                        checked
+                      />
+                      <span class="goal-list__text"
+                        >Design main dashboard UI</span
+                      >
+                    </label>
+                  </li>
+                  <li class="goal-list__item">
+                    <label class="goal-list__label"
+                      ><input
+                        class="goal-list__checkbox"
+                        type="checkbox"
+                        checked
+                      />
+                      <span class="goal-list__text"
+                        >Implement core features</span
+                      >
+                    </label>
+                  </li>
+                  <li class="goal-list__item">
+                    <label class="goal-list__label"
+                      ><input class="goal-list__checkbox" type="checkbox" />
+                      <span class="goal-list__text"
+                        >Write basic documentation</span
+                      >
+                    </label>
+                  </li>
+                  <li class="goal-list__item">
+                    <label class="goal-list__label"
+                      ><input class="goal-list__checkbox" type="checkbox" />
+                      <span class="goal-list__text"
+                        >Plan next week's tasks
+                      </span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+            </div>
           </section>
         </main>
       </div>

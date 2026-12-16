@@ -11,9 +11,10 @@
     "welcome-section welcome-section"
     "statistics-section statistics-section"
     "projects-section activity-section"
-    "quick-access-section quick-access-section";
+    "goals-section goals-section";
 
   gap: var(--gap-spacing);
+  row-gap: var(--spacing-md);
   padding: var(--spacing-lg);
 }
 
@@ -32,7 +33,7 @@
   display: flex;
   align-items: center;
   gap: var(--spacing-lg);
-  padding: var(--spacing-lg);
+  padding: var(--spacing-md) var(--spacing-lg);
   background-image: linear-gradient(
     90deg,
     var(--color-card) 0%,
@@ -133,7 +134,11 @@
   padding: var(--spacing-md);
 }
 
-.quick-access-section {
-  grid-area: quick-access-section;
+.goals-section {
+  grid-area: goals-section;
+  display: flex;
+  flex-direction: column;
+
+  gap: var(--spacing-sm);
   padding: var(--spacing-md);
 }

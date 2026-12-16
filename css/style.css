@@ -3,12 +3,18 @@
 @import "./components/stat-card.css";
 @import "./components/section-header.css";
 @import "./components/project-list.css";
-@import "./components/progress-bar.css";
 @import "./components/activity-list.css";
+@import "./components/goal-list.css";
+@import "./components/progress-bar.css";
+@import "./components/circular-progress.css";
 
 @import "./pages/dashboard.css";
 
 /* Global Styles */
+:root {
+  color-scheme: dark;
+}
+
 body {
   font-family: var(--font-family-base);
   background-color: var(--color-background);

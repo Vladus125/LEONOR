@@ -1,0 +1,30 @@
+.circular-progress {
+  --circular-progress-accent: var(--color-accent);
+  --circular-progress-stroke: 8;
+  display: block;
+  width: 120px;
+  height: auto;
+  max-width: 100%;
+}
+
+.circular-progress__track {
+  stroke: var(--border-color);
+  stroke-width: var(--circular-progress-stroke);
+}
+.circular-progress__value {
+  stroke: var(--circular-progress-accent);
+  stroke-width: var(--circular-progress-stroke);
+  stroke-linecap: round;
+}
+
+.circular-progress__percentage {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  fill: var(--color-text);
+}
+
+.circular-progress__label {
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+  fill: var(--color-muted);
+}
